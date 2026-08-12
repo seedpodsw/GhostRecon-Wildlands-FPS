@@ -1,0 +1,3 @@
+
+LIBRARY EasyAntiCheat_x64
+EXPORTS CreateGameClient

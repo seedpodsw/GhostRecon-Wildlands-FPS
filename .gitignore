@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Game binaries / huge local copies (never ship Ubisoft EXEs)
+*.exe
+*.bin
+1st Person Mod EXE Version/
+LastRites_FPS_Patched/
+file_sets/
+file_toggle_state.json
+
+# Block random DLLs, but keep the tiny EAC stubs we ship
+*.dll
+!eac_stubs/EasyAntiCheat_x64.dll
+!eac_stubs/EasyAntiCheat_x86.dll
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Local noise
+*.log
+.tmp/
